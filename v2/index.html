@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.6.2/cropper.min.css">
 </head>
 <body><main class="app">
-<header><h1>Minha cartela de bingo</h1><p>V2 · Reconhecimento aprimorado. Toque nos números sorteados para marcar.</p></header>
+<header><h1>Minha cartela de bingo</h1><p>V2.1 · Reconhecimento aprimorado. Toque nos números sorteados para marcar.</p></header>
 <section id="empty" class="panel"><h2>Cadastre sua cartela</h2><p>Tire uma foto ou escolha uma imagem da galeria.</p><div class="actions"><label class="btn primary" for="camera">Tirar foto</label><label class="btn secondary" for="gallery">Escolher da galeria</label></div><input id="camera" type="file" accept="image/*" capture="environment" hidden><input id="gallery" type="file" accept="image/*" hidden></section>
 <section id="crop" class="panel hidden"><h2>Ajuste a cartela</h2><p>Enquadre somente a cartela inteira, incluindo as 3 linhas e 9 colunas. Procure deixar a grade reta e bem iluminada.</p><div class="crop-wrap"><img id="photo" alt="Foto da cartela"></div><div class="actions"><button id="cancel" class="btn secondary">Cancelar</button><button id="recognize" class="btn primary">Ler números</button></div><p id="status" aria-live="polite"></p><div id="scanProgress" class="scan-progress hidden" aria-label="Progresso do reconhecimento"></div></section>
 <section id="review" class="panel hidden"><h2>Confira sua cartela</h2><p>Revise os números reconhecidos. Casas vazias ficam em azul; leituras duvidosas ficam destacadas.</p><div id="reviewGrid" class="review-grid"></div><div class="actions"><button id="back" class="btn secondary">Voltar</button><button id="save" class="btn primary">Confirmar cartela</button></div><p id="error" class="error"></p></section>
